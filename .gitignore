@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pkl
+*.egg-info/
+venv/
+env/
+
+# Data (too large for github)
+data/creditcard.csv
+
+# Model files (optional - remove these lines if you want to push them)
+model/fraud_model.pkl
+model/scaler.pkl
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
